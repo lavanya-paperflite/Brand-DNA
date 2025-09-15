@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Brand DNA Prompt</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    background-color: #f9f9f9;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+  }
+  .container {
+    max-width: 600px;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  }
+  pre {
+    white-space: pre-wrap;
+    word-wrap: break-word;
+    font-family: monospace;
+    font-size: 14px;
+    line-height: 1.5;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    background-color: #fefefe;
+  }
+  button {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 20px;
+    font-size: 14px;
+    font-weight: bold;
+    color: #fff;
+    background-color: #4a90e2;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+  }
+  button:hover {
+    background-color: #357ABD;
+  }
+</style>
+</head>
+<body>
+<div class="container">
+  <h2>Brand DNA Prompt</h2>
+  <p>Click the button below to copy the full prompt to your clipboard:</p>
+  <pre id="promptText">
+I want you to understand our company on a foundational level, gathering information that will be useful across every aspect of marketing, positioning, and growth. Start by reviewing what you already know about us, if anything, and then build on that by asking thoughtful questions that go beyond immediate campaigns or tactics.
+
+Focus on learning about our core identity, values, vision, and long-term goals, as well as the unique characteristics of our market, products, customers, and culture. Your goal is to uncover the elements that define who we are as a company, what we stand for, and how we want to be perceived.
+
+Ask questions that, once answered, will help guide decisions in branding, messaging, campaigns, customer experience, and community-building — not just in the short term, but over the company’s lifetime.
+  </pre>
+  <button onclick="copyPrompt()">Copy Prompt</button>
+</div>
+
+<script>
+function copyPrompt() {
+  const promptText = document.getElementById('promptText').innerText;
+  navigator.clipboard.writeText(promptText).then(() => {
+    alert('Prompt copied to clipboard!');
+  }).catch(err => {
+    alert('Failed to copy prompt: ', err);
+  });
+}
+</script>
+</body>
+</html>
